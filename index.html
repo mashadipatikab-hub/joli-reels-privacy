@@ -170,7 +170,7 @@
 
     <span class="eyebrow">Usia 13+ • Google Play Compliant</span>
     <h1>Kebijakan Privasi Joli Reels</h1>
-    <p class="updated">Terakhir diperbarui: 12 Desember 2026</p>
+    <p class="updated">Terakhir diperbarui: 29 Desember 2026</p>
 
     <section class="doc">
       <h2>1. Ruang Lingkup &amp; Batasan Usia (13+)</h2>
@@ -186,14 +186,21 @@
         <li><strong>Konten Buatan Pengguna (UGC):</strong> Video, foto, story (kedaluwarsa otomatis dalam 24 jam), stiker kustom, komentar, suka, simpan, dan postingan ulang.</li>
         <li><strong>Kotak Masuk &amp; Obrolan:</strong> Pesan teks, media foto/video, pesan suara (voice note), stiker/GIF (termasuk pencarian melalui GIPHY API), reaksi, dan status aktivitas/kehadiran.</li>
         <li><strong>Interaksi &amp; Privasi:</strong> Daftar pengikut/mengikuti, pengaturan privasi daftar pengikut (Terlihat Publik atau Privat), riwayat Tayangan Profil, serta daftar Akun yang Diblokir.</li>
-        <li><strong>Data Teknis &amp; Iklan:</strong> Token notifikasi push (FCM), analitik penggunaan aplikasi, serta pengenal iklan untuk layanan iklan (Google AdMob).</li>
+        <li><strong>Data Teknis &amp; Iklan:</strong> Token notifikasi push (FCM), analitik penggunaan aplikasi, serta pengenal iklan dan data interaksi iklan untuk layanan iklan pihak ketiga (<strong>Google AdMob</strong> untuk iklan Native dan <strong>Unity Ads</strong> untuk iklan Rewarded &amp; Banner).</li>
+        <li><strong>Data Anti-Penyalahgunaan &amp; Penarikan Koin:</strong> Pengenal perangkat (<em>device identifier</em>) serta nomor tujuan penarikan (misalnya nomor DANA yang dinormalisasi) yang diproses khusus saat pengguna mengikuti Check-in Harian, klaim koin, atau mengajukan penarikan hadiah.</li>
       </ul>
     </section>
 
     <section class="doc">
       <h2>3. Penggunaan &amp; Penyimpanan Data</h2>
       <p>
-        Data digunakan untuk mengoperasikan fitur inti aplikasi, mempersonalisasi umpan konten, menjaga keamanan komunitas (sensor kata kasar, pelaporan konten/pengguna, dan pemblokiran), serta mengirimkan notifikasi aktivitas. Media disimpan melalui infrastruktur Cloudflare R2 dan metadata dikelola melalui Supabase dengan kontrol akses yang aman.
+        Data digunakan untuk mengoperasikan fitur inti aplikasi, mempersonalisasi umpan konten, menjaga keamanan komunitas (sensor kata kasar, pelaporan konten/pengguna, dan pemblokiran), mengirimkan notifikasi aktivitas, serta mencegah penyalahgunaan multi-akun pada program koin dan penarikan hadiah (pembatasan 1 perangkat untuk 1 akun dan pencegahan duplikasi nomor tujuan penarikan lintas akun). Media disimpan melalui infrastruktur Cloudflare R2 dan metadata dikelola melalui Supabase dengan kontrol akses yang aman.
+      </p>
+      <p>
+        Layanan iklan pihak ketiga memproses data sesuai kebijakan privasi masing-masing:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Google AdMob</a>
+        dan
+        <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi Unity Ads</a>.
       </p>
     </section>
 
