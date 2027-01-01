@@ -6,6 +6,8 @@
   <title>Kebijakan Privasi — Joli Reels</title>
   <meta name="description" content="Kebijakan Privasi Joli Reels — data yang dikumpulkan, penggunaan, kontrol privasi, dan penghapusan data.">
   <meta name="theme-color" content="#0c0c10">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -61,11 +63,16 @@
       border-radius: 14px;
       display: grid;
       place-items: center;
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      color: #111;
+      overflow: hidden;
       background: linear-gradient(135deg, var(--gold), var(--gold-2));
       box-shadow: 0 12px 32px rgba(245, 180, 0, 0.22);
+    }
+
+    .brand img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .brand-name { font-weight: 700; font-size: 18px; letter-spacing: -0.02em; }
@@ -154,7 +161,9 @@
   <main class="wrap">
     <header class="site-header">
       <a class="brand-row" href="https://mashadipatikab-hub.github.io/joli-reels/" style="text-decoration:none;color:inherit">
-        <div class="brand" aria-hidden="true">JR</div>
+        <div class="brand">
+          <img src="logo.png" alt="Logo Joli Reels">
+        </div>
         <div>
           <div class="brand-name">Joli Reels</div>
           <div class="brand-tag">Drama pendek, progres tetap aman.</div>
@@ -170,7 +179,7 @@
 
     <span class="eyebrow">Usia 13+ • Google Play Compliant</span>
     <h1>Kebijakan Privasi Joli Reels</h1>
-    <p class="updated">Terakhir diperbarui: 29 Desember 2026</p>
+    <p class="updated">Terakhir diperbarui: 1 Januari 2027</p>
 
     <section class="doc">
       <h2>1. Ruang Lingkup &amp; Batasan Usia (13+)</h2>
@@ -183,10 +192,10 @@
       <h2>2. Data yang Kami Kumpulkan</h2>
       <ul>
         <li><strong>Informasi Akun &amp; Multi-Akun Google:</strong> Nama tampilan, username (@handle), bio, foto profil, alamat email Google (jika masuk dengan Google), serta kode pemulihan perangkat. Mode Tamu juga didukung dengan akses terbatas.</li>
-        <li><strong>Konten Buatan Pengguna (UGC):</strong> Video, foto, story (kedaluwarsa otomatis dalam 24 jam), stiker kustom, komentar, suka, simpan, dan postingan ulang.</li>
+        <li><strong>Konten Buatan Pengguna (UGC):</strong> Video, foto, novel/cerita (Tab BACA), story (kedaluwarsa otomatis dalam 24 jam), stiker kustom, grup komunitas, komentar, suka, simpan, dan postingan ulang.</li>
         <li><strong>Kotak Masuk &amp; Obrolan:</strong> Pesan teks, media foto/video, pesan suara (voice note), stiker/GIF (termasuk pencarian melalui GIPHY API), reaksi, dan status aktivitas/kehadiran.</li>
         <li><strong>Interaksi &amp; Privasi:</strong> Daftar pengikut/mengikuti, pengaturan privasi daftar pengikut (Terlihat Publik atau Privat), riwayat Tayangan Profil, serta daftar Akun yang Diblokir.</li>
-        <li><strong>Data Teknis &amp; Iklan:</strong> Token notifikasi push (FCM), analitik penggunaan aplikasi, serta pengenal iklan dan data interaksi iklan untuk layanan iklan pihak ketiga (<strong>Google AdMob</strong> untuk iklan Native dan <strong>Unity Ads</strong> untuk iklan Rewarded &amp; Banner).</li>
+        <li><strong>Data Teknis &amp; Iklan:</strong> Token notifikasi push (FCM), analitik penggunaan aplikasi, serta pengenal iklan dan data verifikasi tayangan iklan pihak ketiga untuk <strong>Google AdMob</strong> (iklan Native &amp; Rewarded Hybrid dengan <em>Server-Side Verification / SSV</em>) dan <strong>Unity Ads</strong> (iklan Rewarded Hybrid dengan <em>Server-to-Server / S2S</em> &amp; Banner).</li>
         <li><strong>Data Anti-Penyalahgunaan &amp; Penarikan Koin:</strong> Pengenal perangkat (<em>device identifier</em>) serta nomor tujuan penarikan (misalnya nomor DANA yang dinormalisasi) yang diproses khusus saat pengguna mengikuti Check-in Harian, klaim koin, atau mengajukan penarikan hadiah.</li>
       </ul>
     </section>
@@ -194,7 +203,7 @@
     <section class="doc">
       <h2>3. Penggunaan &amp; Penyimpanan Data</h2>
       <p>
-        Data digunakan untuk mengoperasikan fitur inti aplikasi, mempersonalisasi umpan konten, menjaga keamanan komunitas (sensor kata kasar, pelaporan konten/pengguna, dan pemblokiran), mengirimkan notifikasi aktivitas, serta mencegah penyalahgunaan multi-akun pada program koin dan penarikan hadiah (pembatasan 1 perangkat untuk 1 akun dan pencegahan duplikasi nomor tujuan penarikan lintas akun). Media disimpan melalui infrastruktur Cloudflare R2 dan metadata dikelola melalui Supabase dengan kontrol akses yang aman.
+        Data digunakan untuk mengoperasikan fitur inti aplikasi, mempersonalisasi umpan konten, menjaga keamanan komunitas (sensor kata kasar, pelaporan konten/pengguna, dan pemblokiran), mengirimkan notifikasi aktivitas, serta mencegah penyalahgunaan multi-akun pada program koin dan penarikan hadiah (pembatasan 1 perangkat untuk 1 akun, verifikasi iklan sisi server SSV/S2S, dan pencegahan duplikasi nomor tujuan penarikan lintas akun). Media disimpan melalui infrastruktur Cloudflare R2 dan metadata dikelola melalui Supabase dengan kontrol akses ketat (<em>Row Level Security</em>).
       </p>
       <p>
         Layanan iklan pihak ketiga memproses data sesuai kebijakan privasi masing-masing:
@@ -227,7 +236,7 @@
     </div>
 
     <footer>
-      <span>© 2026 Joli Reels. Seluruh hak dilindungi.</span>
+      <span>© 2027 Joli Reels. Seluruh hak dilindungi.</span>
       <span>
         <a href="https://mashadipatikab-hub.github.io/joli-reels/">Beranda</a>
         ·
